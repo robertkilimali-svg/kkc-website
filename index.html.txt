@@ -1,0 +1,137 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Kashlink Kenya Consultancy</title>
+<style>
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+    background: #f4f4f4;
+    color: #333;
+}
+
+header {
+    background: #111;
+    color: white;
+    padding: 20px;
+    text-align: center;
+}
+
+header h1 {
+    margin: 0;
+    color: orange;
+}
+
+.hero {
+    text-align: center;
+    padding: 60px 20px;
+    background: white;
+}
+
+.hero h2 {
+    font-size: 32px;
+}
+
+.btn {
+    background: orange;
+    color: white;
+    padding: 12px 25px;
+    text-decoration: none;
+    border-radius: 5px;
+    display: inline-block;
+    margin-top: 20px;
+}
+
+.section {
+    padding: 50px 20px;
+    text-align: center;
+}
+
+.services {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 20px;
+}
+
+.card {
+    background: white;
+    padding: 20px;
+    width: 250px;
+    border-radius: 10px;
+    box-shadow: 0 4px 8px rgba(0,0,0,0.1);
+}
+
+footer {
+    background: #111;
+    color: white;
+    text-align: center;
+    padding: 20px;
+}
+
+.whatsapp {
+    position: fixed;
+    bottom: 20px;
+    right: 20px;
+    background: green;
+    color: white;
+    padding: 15px;
+    border-radius: 50%;
+    text-decoration: none;
+    font-weight: bold;
+}
+</style>
+</head>
+<body>
+
+<header>
+    <h1>KKC</h1>
+    <p>Kashlink Kenya Consultancy</p>
+</header>
+
+<section class="hero">
+    <h2>Your Last Hope of Advice</h2>
+    <p>Professional Relationship & Financial Advisory Services</p>
+    <a href="#contact" class="btn">Book Consultation</a>
+</section>
+
+<section class="section">
+    <h2>About Moses Muthama</h2>
+    <p>Certified Consultant specializing in relationship counseling and financial advisory services. Helping individuals and families make better life and financial decisions.</p>
+</section>
+
+<section class="section">
+    <h2>Our Services</h2>
+    <div class="services">
+        <div class="card">
+            <h3>Relationship Advisory</h3>
+            <p>Guidance on marriage, dating, and family matters.</p>
+        </div>
+        <div class="card">
+            <h3>Financial Advisory</h3>
+            <p>Smart financial planning and wealth guidance.</p>
+        </div>
+        <div class="card">
+            <h3>Private Consultation</h3>
+            <p>Confidential one-on-one sessions.</p>
+        </div>
+    </div>
+</section>
+
+<section class="section" id="contact">
+    <h2>Contact Us</h2>
+    <p>📞 0708173287 | 0789409983</p>
+    <p>📧 mosmakmuth@gmail.com</p>
+    <p>📍 Utawala, Nairobi @ Evergreen Court, Benedicta</p>
+</section>
+
+<footer>
+    <p>© 2026 Kashlink Kenya Consultancy. All Rights Reserved.</p>
+</footer>
+
+<a class="whatsapp" href="https://wa.me/254708173287" target="_blank">WA</a>
+
+</body>
+</html>
